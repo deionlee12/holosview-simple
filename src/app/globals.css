@@ -1,0 +1,20 @@
+/* globals.css — base styling for splash page */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  color: white;
+  font-family: 'Inter', sans-serif;
+  text-align: center;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+h1, h2, p {
+  margin: 0.5rem 0;
+}
